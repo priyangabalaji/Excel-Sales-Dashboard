@@ -5,7 +5,7 @@ This project focuses on analyzing sales data and creating an interactive Sales P
 
 ## Dashboard View
 ![Image 1](img/dashboard(1).png)
-![Image 2](img/dashboard(2).png)
+
 
 ## Tools Used
 - Microsoft Excel
